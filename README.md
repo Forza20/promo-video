@@ -4,6 +4,9 @@ A 10-second video (1920×1080, 30 fps) made entirely in code with [Remotion](htt
 
 ## Scenes
 
+Examples of videos I like are in `references/` (local only, not committed). See its README.
+
+
 | Frames | Scene | File |
 | --- | --- | --- |
 | 0–90 | Slow push-in on the illustration with the title "From raw data to value" | `src/scenes/IntroScene.tsx` |
